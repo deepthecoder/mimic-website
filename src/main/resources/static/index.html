@@ -118,9 +118,10 @@
     }
     .hero-kicker{font-size:10px;font-weight:600;letter-spacing:4px;text-transform:uppercase;color:rgba(255,255,255,0.55);margin-bottom:20px;display:flex;align-items:center;gap:12px;opacity:0;animation:aup .7s ease .1s forwards}
     .hero-kicker::before,.hero-kicker::after{content:'';flex:1;max-width:60px;height:1px;background:rgba(193,26,26,0.6)}
-    .hero-h1{font-family:var(--serif);font-size:clamp(42px,6vw,82px);font-weight:600;line-height:1.03;color:var(--white);margin-bottom:18px;opacity:0;animation:aup .8s ease .25s forwards}
+    .hero-h1{font-family:var(--serif);font-size:clamp(38px,5.2vw,72px);font-weight:600;line-height:1.08;color:var(--white);margin-bottom:16px;max-width:1200px;opacity:0;animation:aup .8s ease .25s forwards}
     .hero-h1 em{font-style:italic;font-weight:300;color:#ffb3b3}
-    .hero-sub{font-size:11px;font-weight:500;letter-spacing:3px;text-transform:uppercase;color:rgba(255,255,255,0.5);margin-bottom:36px;opacity:0;animation:aup .7s ease .4s forwards}
+    .hero-sub{font-size:11px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,0.7);margin-bottom:12px;max-width:1000px;line-height:1.7;opacity:0;animation:aup .7s ease .4s forwards}
+    .hero-sub + .hero-sub{margin-bottom:28px;font-size:10px;letter-spacing:1.8px}
     .hero-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;opacity:0;animation:aup .7s ease .55s forwards}
     .btn-gw{display:inline-flex;align-items:center;gap:8px;border:1.5px solid rgba(255,255,255,0.5);color:var(--white);font-size:11px;font-weight:600;letter-spacing:2px;text-transform:uppercase;padding:13px 28px;text-decoration:none;border-radius:2px;transition:all .25s}
     .btn-gw:hover{border-color:var(--white);background:rgba(255,255,255,0.12);color:var(--white)}
@@ -448,8 +449,9 @@
       }
       .hero-body{padding:24px 20px 90px}
       .hero-kicker{font-size:8px;letter-spacing:2.5px;margin-bottom:14px}
-      .hero-h1{font-size:clamp(30px,7.5vw,46px);margin-bottom:12px}
-      .hero-sub{font-size:9px;letter-spacing:1.5px;margin-bottom:24px}
+      .hero-h1{font-size:clamp(27px,7vw,42px);line-height:1.1;margin-bottom:12px;max-width:100%}
+      .hero-sub{font-size:9px;letter-spacing:1px;line-height:1.6;margin-bottom:8px;max-width:100%}
+      .hero-sub + .hero-sub{font-size:8px;letter-spacing:.8px;margin-bottom:18px}
       .hero-btns{gap:10px}
       .btn-gw,.btn-sr{font-size:9px;padding:11px 20px;letter-spacing:1.2px}
       .hero-stats{grid-template-columns:repeat(2,1fr)}
@@ -505,8 +507,9 @@
   <div class="hero-ov"></div>
   <div class="hero-body">
     <p class="hero-kicker">Dubai's Premier Exhibition Studio</p>
-    <h1 class="hero-h1">The Architecture of<br><em>Brand Presence.</em></h1>
-    <p class="hero-sub">Exhibition Stand Builders &amp; Retail Fit-Out Specialists · DWTC &amp; ADNEC</p>
+    <h1 class="hero-h1">WE BUILD SPACES.<br><em>BRANDS MAKE IMPRESSIONS.</em></h1>
+    <p class="hero-sub">From Concept to Creation. From Design to Execution.</p>
+    <p class="hero-sub">Exhibition Stands | POSM Displays | Retail Branding | Custom Fabrication</p>
     <div class="hero-btns">
       <a href="gallery.php.html" class="btn-gw">Discover the Work <i class="bi bi-arrow-right"></i></a>
       <a href="index.html#lead-form" class="btn-sr">Get a Quote</a>
