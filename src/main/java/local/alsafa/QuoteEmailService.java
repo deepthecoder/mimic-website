@@ -70,7 +70,10 @@ public class QuoteEmailService {
                         "mobile",
                         fields.getOrDefault("contact", "")) + "\n"
                 + "Service: " + fields.getOrDefault("service", "") + "\n"
-                + "Message: " + fields.getOrDefault("message", "") + "\n");
+                + "Exhibition Name: " + fields.getOrDefault("exhibitionName", "") + "\n"
+                + "Exhibition Location: " + fields.getOrDefault("exhibitionLocation", "") + "\n"
+                + "Stand Size: " + fields.getOrDefault("standSize", "") + "\n"
+                + "Project Requirements: " + fields.getOrDefault("message", "") + "\n");
 
         restClient.post()
                 .uri("/emails")

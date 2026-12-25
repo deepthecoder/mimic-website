@@ -19,7 +19,7 @@ import org.springframework.web.multipart.MultipartFile;
 @Service
 public class LocalSubmissionService {
     private static final Set<String> FIELDS = Set.of(
-            "name", "company", "email", "mobile", "contact", "service", "posting", "message", "resume");
+            "name", "company", "email", "mobile", "contact", "service", "posting", "exhibitionName", "exhibitionLocation", "standSize", "message", "resume");
     private final ObjectMapper json;
     private final Path directory;
 
