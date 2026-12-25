@@ -178,8 +178,8 @@
     /* Masonry-style grid */
     .grid-container{
       display:grid;
-      gap:6px;
-      grid-template-columns:repeat(auto-fill,minmax(280px,1fr));
+      gap:10px;
+      grid-template-columns:repeat(auto-fill,minmax(320px,1fr));
       grid-auto-flow:dense;
     }
     .grid-container .item{
@@ -193,7 +193,7 @@
       width:100%;height:100%;
       object-fit:cover;display:block;
       transition:transform .5s ease;
-      min-height:200px;
+      min-height:240px;
     }
     /* hover overlay */
     .grid-container .item a::after{
@@ -234,7 +234,7 @@
     }
     @media(max-width:1024px){
       .ft-in{grid-template-columns:1fr 1fr 1fr}
-      .grid-container{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+      .grid-container{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
     }
     @media(max-width:768px){
       #hdr{padding:0 14px;height:60px;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:0}
@@ -2069,7 +2069,7 @@
   <div class="ft-in">
     <div>
       <div class="ft-logo"><img src="assets/images/al-safa.png" alt="Al Safa Exhibition Stands Manufacturing LLC"></div>
-      <p class="ft-about">Your direct manufacturing partner in the UAE. ISO &amp; SEDEX certified exhibition stand builders in Sharjah.</p>
+      <p class="ft-about">Your direct manufacturing partner in the UAE, with ISO certifications and SEDEX membership.</p>
       <div class="ft-badges">
         <span class="ft-badge">ISO Certified</span>
         <span class="ft-badge">DWTC Approved</span>
